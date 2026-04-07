@@ -24,5 +24,6 @@ ui_*.h
 .qmake.stash
                                                                                                                                 
   # Qt Creator IDE files
-build/.qtc_clangd/                                                                                                                  
+build/.qtc_clangd/ 
+lib/.qtc_clangd/                                                                                                                                                                                                                                   
 *.autosave     
