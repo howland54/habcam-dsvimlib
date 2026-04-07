@@ -1,0 +1,9 @@
+# ninja log v5
+0	29	1685896443816825475	CMakeFiles/dsvimlib.dir/src/mkdir_p.cpp.o	56765f11a59ad37a
+0	34	1685896443824825572	CMakeFiles/dsvimlib.dir/src/imageTalk.cpp.o	5aa150848ed514b0
+0	36	1685896443824825572	CMakeFiles/dsvimlib.dir/src/launch_timer.cpp.o	a3a68c12b232fbdd
+0	37	1685896443824825572	CMakeFiles/dsvimlib.dir/src/IniFile.cpp.o	7ce9abdeda300a9e
+1	53	1685896443840825764	CMakeFiles/dsvimlib.dir/src/nio_thread.cpp.o	8123c10c4da9dd35
+1	61	1685896443848825860	CMakeFiles/dsvimlib.dir/src/time_util.cpp.o	37254d774eaa3b75
+1	64	1685896443852825909	CMakeFiles/dsvimlib.dir/src/msg_util.cpp.o	1b2d70128e1d7f28
+64	103	1685896443892826390	libdsvimlib.so	9221d56a25df639d

@@ -1,0 +1,28 @@
+# CMake build artifacts                                                                                                       
+CMakeFiles/                                                                                                                   
+CMakeCache.txt                                                                                                                
+cmake_install.cmake
+Makefile                                                                                                                      
+*.cmake      
+*.ninja   
+build/   
+CMakeLists.txt.user                                                                                                                     
+                  
+  # Compiled output
+lib/*.a
+lib/*.so
+lib/*.so.*
+lib/*.o                                                                                                                           
+   
+  # Qt/qmake artifacts                                                                                                          
+*.pro.user      
+*.pro.user.*                                                                                                                  
+moc_*.cpp
+moc_*.h                                                                                                                       
+qrc_*.cpp       
+ui_*.h
+.qmake.stash
+                                                                                                                                
+  # Qt Creator IDE files
+build/.qtc_clangd/                                                                                                                  
+*.autosave     
